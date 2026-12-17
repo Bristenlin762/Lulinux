@@ -1,0 +1,5 @@
+/lulinux
+/fs-test
+*.img
+*.o
+__pycache__/
