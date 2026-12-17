@@ -2,9 +2,9 @@
 
 A Unix-like operating system simulator in C for Linux. One host process runs a shell, user-space tasks, a weighted scheduler and a persistent inode filesystem. Every command runs inside the simulator. The shell cannot execute host programs.
 
-[Watch the 56-second terminal demo (MP4)](docs/Lulinux-demo.mp4)
+[Watch the 56-second terminal demo on YouTube](https://youtu.be/1M9qRM6xPZo)
 
-[![Three CPU-bound jobs in the simulator](docs/scheduler.png)](docs/Lulinux-demo.mp4)
+[![Three CPU-bound jobs in the simulator](docs/scheduler.png)](https://youtu.be/1M9qRM6xPZo)
 
 The video replays captured terminal output with edited timing. It shows a pipeline, a disk remount, priority scheduling and job control.
 
